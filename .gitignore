@@ -22,3 +22,4 @@ __pycache__/
 grabaciones/
 **TPs/datos_zip/*
 TPs/archivo.zip
+.DS_Store
