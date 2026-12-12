@@ -20,3 +20,5 @@ __pycache__/
 *.py
 **/online/
 grabaciones/
+**TPs/datos_zip/*
+TPs/archivo.zip
